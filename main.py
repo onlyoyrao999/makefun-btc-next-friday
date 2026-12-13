@@ -1,6 +1,6 @@
 import os
 
-LINE = "Bitcoin: $94,250 next Friday, Dec 18 — persistent spot-ETF inflows are absorbing every dip faster than sellers can replenish supply."
+LINE = "BTC: $94,250 next Friday, Dec 18 — relentless spot-ETF inflows keep buying every dip, starving sellers of the supply needed to push lower."
 
 
 def main():
