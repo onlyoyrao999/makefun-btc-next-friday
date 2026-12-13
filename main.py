@@ -1,6 +1,10 @@
+"""BTC next-Friday forecast entry."""
 import os
 
-LINE = "BTC: $94,250 next Friday, Dec 18 — relentless spot-ETF inflows keep buying every dip, starving sellers of the supply needed to push lower."
+LINE = (
+    "BTC: $94,250 next Friday, Dec 18 — steady spot-ETF inflows "
+    "keep buying every dip, leaving sellers too little supply to push lower."
+)
 
 
 def main():
